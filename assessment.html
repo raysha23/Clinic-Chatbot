@@ -1,0 +1,67 @@
+<!-- File path: assessment.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Symptom Assessment Summary</title>
+    <link rel="stylesheet" href="css/assessment.css" />
+  </head>
+  <body data-state="not-urgent">
+    <header>
+      <h1>Health Assessment</h1>
+    </header>
+    <div class="container">
+      <div class="status-icon" id="icon">✓</div>
+      <h2 class="status-title" id="title">Not Urgent</h2>
+
+      <div class="info-box">
+        <p class="info-main" id="main-msg">
+          Your symptoms appear to be mild. Rest, stay hydrated, and monitor your
+          symptoms.
+        </p>
+        <div class="info-sub">
+          <span>📅</span>
+          <p id="sub-msg">
+            Self-care at home is recommended. Visit the clinic if symptoms
+            worsen.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Your Summary</h3>
+        <div class="row">
+          <span>Symptoms:</span><strong id="sum-symp">Stomach pain</strong>
+        </div>
+        <div class="row">
+          <span>Severity:</span><strong id="sum-sev">Mild</strong>
+        </div>
+        <div class="row">
+          <span>Duration:</span><strong id="sum-dur">Started today</strong>
+        </div>
+        <hr class="divider" />
+        <div class="row">
+          <span>Sleep:</span><strong id="sum-slp">Good</strong>
+        </div>
+        <div class="row">
+          <span>Eating:</span><strong id="sum-eat">Good</strong>
+        </div>
+        <div class="row">
+          <span>Hydration:</span><strong id="sum-hyd">Good</strong>
+        </div>
+      </div>
+
+      <button class="btn btn-primary">Schedule Clinic Visit</button>
+      <button class="btn btn-secondary">⌂ Back to Home</button>
+      <footer>
+        <p>
+          This assessment is for informational purposes only and does not
+          replace professional medical advice. If you're experiencing a medical
+          emergency, call 911 immediately.
+        </p>
+      </footer>
+    </div>
+    <script src="js/assessment.js"></script>
+  </body>
+</html>

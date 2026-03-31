@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  color: #334155;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  padding-bottom: 30px;
+}
+
+/* Header Styles */
+.header {
+  background-color: #1d4ed8; /* Blue color */
+  color: white;
+  padding: 24px 30px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-circle {
+  font-size: 24px;
+  /* background: rgba(255, 255, 255, 0.2); */
+  background-color: white;
+  padding: 10px;
+  border-radius: 50%;
+  
+}
+.logo-circle img {
+  width: 33px;
+  height: 24px;
+}
+.bi-heart-pulse {
+    font-size: 30px;
+    color: #1d4ed8;
+}
+.bi-card-checklist {
+    font-size: 30px;
+    color: #22c55e;
+}
+.bi-clock {
+    font-size: 30px;
+    color: #7c3aed;
+
+}
+.bi-geo-alt-fill {
+    font-size: 30px;
+    color: #f97316;
+}
+.header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.header p {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* Card Styles */
+.menu-list {
+  /* padding: 20px 32px; */
+  padding-right: 8px;
+  padding-left: 8px;
+  margin-top: 35px;
+
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+
+.card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  background-color: #fdfdfd;
+}
+
+.icon-box {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+/* Card Specific Colors */
+.blue-bg {
+  background-color: #eff6ff;
+}
+.green-bg {
+  background-color: #f0fdf4;
+}
+.purple-bg {
+  background-color: #f5f3ff;
+}
+.orange-bg {
+  background-color: #fff7ed;
+}
+
+.card-text {
+  flex-grow: 1;
+}
+
+.card-text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.card-text p {
+  font-size: 15px;
+  color: #64748b;
+}
+
+.arrow {
+  color: #cbd5e1;
+  font-size: 3rem;
+  font-weight: 300;
+}
+
+/* Footer elements */
+.emergency-banner {
+  margin: 10px 32px;
+  padding: 14px;
+  background-color: #fef2f2;
+  border: 1px solid #fee2e2;
+  border-radius: 8px;
+  color: #b91c1c;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.staff-login {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 1rem;
+  color: #94a3b8;
+  cursor: pointer;
+}
+.staff-login a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.staff-login:hover {
+  color: #64748b;
+}

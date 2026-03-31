@@ -1,0 +1,106 @@
+<!-- File Path: staff-dashboard.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Dashboard</title>
+    <link rel="stylesheet" href="css/staff-daashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <header class="header">
+        <a href="login.html">
+          <span class="back-arrow">←</span>
+        </a>
+        <div>
+          <h1>Staff Dashboard</h1>
+          <p>Student Health Pre-Triage</p>
+        </div>
+      </header>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="icon-circle blue">👥</div>
+          <div class="stat-info">
+            <span class="count">3</span>
+            <span class="label">Total</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="icon-circle red">❗</div>
+          <div class="stat-info">
+            <span class="count">1</span>
+            <span class="label">Urgent</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="icon-circle orange">🕒</div>
+          <div class="stat-info">
+            <span class="count">1</span>
+            <span class="label">Moderate</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="icon-circle green">📈</div>
+          <div class="stat-info">
+            <span class="count">1</span>
+            <span class="label">Not Urgent</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-section">
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            placeholder="Search by student name or symptom..."
+          />
+        </div>
+        <div class="filter-controls">
+          <span>Filter:</span>
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Urgent</button>
+          <button class="filter-btn">Moderate</button>
+          <button class="filter-btn">Not Urgent</button>
+        </div>
+      </div>
+
+      <div class="patient-list">
+        <div class="patient-item">
+          <div class="patient-details">
+            <h3>Alex Johnson</h3>
+            <p class="symptoms">Fever, Headache</p>
+            <p class="meta">
+              🕒 Mar 29, 10:30 AM <span class="dot orange">●</span> Moderate
+            </p>
+          </div>
+          <span class="badge moderate">Moderate</span>
+        </div>
+
+        <div class="patient-item">
+          <div class="patient-details">
+            <h3>Sarah Williams</h3>
+            <p class="symptoms">Difficulty breathing, Cough</p>
+            <p class="meta">
+              🕒 Mar 29, 9:15 AM <span class="dot red">●</span> Severe
+            </p>
+          </div>
+          <span class="badge urgent">Urgent</span>
+        </div>
+
+        <div class="patient-item">
+          <div class="patient-details">
+            <h3>Michael Chen</h3>
+            <p class="symptoms">Stomach pain</p>
+            <p class="meta">
+              🕒 Mar 29, 8:45 AM <span class="dot green">●</span> Mild
+            </p>
+          </div>
+          <span class="badge not-urgent">Not Urgent</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!-- File Path: login.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Login - Clinic Pre-Triage</title>
+    <link rel="stylesheet" href="css/login.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-header">
+        <div class="logo-circle">
+          <img src="images/header-logo-removebg-preview.png" alt="" />
+        </div>
+        <h2>Staff Login</h2>
+        <p>Enter your credentials to access the dashboard</p>
+      </div>
+
+      <form class="login-form">
+        <div class="input-group">
+          <label for="email" class="email-label">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="name@clinic.edu"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <div class="label-wrapper">
+            <label for="password" class="password-label">Password</label>
+            <a href="#" class="forgot-link">Forgot?</a>
+          </div>
+          <input
+            type="password"
+            id="password"
+            placeholder="••••••••"
+            required
+          />
+        </div>
+
+        <button type="submit" class="login-btn">Sign In</button>
+      </form>
+
+      <div class="login-footer">
+        <a href="index.html">← Back to Pre-Triage</a>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const form = document.querySelector(".login-form");
+
+        form.addEventListener("submit", (e) => {
+          e.preventDefault(); // ❗ prevent page reload
+
+          const email = document.getElementById("email").value;
+          const password = document.getElementById("password").value;
+
+          // (Optional) Simple validation
+          if (!email || !password) {
+            alert("Please enter your credentials");
+            return;
+          }
+
+          // ✅ Redirect to dashboard
+          window.location.href = "staff-dashboard.html";
+        });
+      });
+    </script>
+  </body>
+</html>

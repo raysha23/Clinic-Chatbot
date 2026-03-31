@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Availability - Hours</title>
+    <link rel="stylesheet" href="css/clinic-information.css" />
+    <link rel="stylesheet" href="css/animation.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="page-header">
+        <a href="index.html" class="back-arrow">←</a>
+        <div class="header-text">
+          <h1>Clinic Availability</h1>
+          <p>Check our operating hours and availability</p>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="status-banner open fade-up">
+          <div class="status-dot"></div>
+          <div>
+            <strong>Open Now</strong>
+            <p>Current hours: 8:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+
+        <section class="info-section fade-up">
+          <h3 class="section-title">📅 Weekly Schedule</h3>
+          <div class="schedule-list">
+            <div class="schedule-row current">
+              <span>Monday <span class="today-tag">Today</span></span>
+              <span>8:00 AM - 6:00 PM</span>
+            </div>
+            <div class="schedule-row">
+              <span>Tuesday</span><span>8:00 AM - 6:00 PM</span>
+            </div>
+            <div class="schedule-row">
+              <span>Wednesday</span><span>8:00 AM - 6:00 PM</span>
+            </div>
+            <div class="schedule-row">
+              <span>Thursday</span><span>8:00 AM - 6:00 PM</span>
+            </div>
+            <div class="schedule-row">
+              <span>Friday</span><span>8:00 AM - 5:00 PM</span>
+            </div>
+            <div class="schedule-row">
+              <span>Saturday</span><span class="warn">10:00 AM - 2:00 PM</span>
+            </div>
+            <div class="schedule-row">
+              <span>Sunday</span><span class="closed">Closed</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="info-section fade-up">
+          <h3 class="section-title">Contact Information</h3>
+          <p class="contact-text">Phone: (555) 123-4567</p>
+          <p class="contact-text">Email: health@university.edu</p>
+        </section>
+      </main>
+      <script src="js/global-animation.js"></script>
+    </div>
+  </body>
+</html>

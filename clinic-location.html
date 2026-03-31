@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Information - Location</title>
+    <link rel="stylesheet" href="css/clinic-information.css" />
+    <link rel="stylesheet" href="css/animation.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="page-header">
+        <a href="index.html" class="back-arrow">←</a>
+        <div class="header-text">
+          <h1>Clinic Location</h1>
+          <p>Find the campus clinic and directions</p>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="map-placeholder fade-up">
+          <div class="map-icon">📍</div>
+          <p class="map-title">Clinic Location Preview</p>
+          <p class="map-sub">Upper Ground Floor – Beside SWS Office</p>
+        </div>
+
+        <section class="info-section address-card fade-up">
+          <h3 class="section-title">📍 Location Details</h3>
+          <div class="address-details">
+            <p>Upper Ground Floor – Cyber 1 Building</p>
+            <p>Beside the SWS Office</p>
+          </div>
+          <button class="directions-btn" id="directionsBtn">
+            Get Directions
+          </button>
+        </section>
+
+        <section class="info-section fade-up">
+          <h3 class="section-title">📍 How to Find Us</h3>
+          <ol class="steps-list">
+            <li>
+              Enter the Asian College of Technology – Cyber 1 Building through
+              the main entrance (Upper Ground Floor)
+            </li>
+            <li>Upon entering, turn to the left side</li>
+            <li>The Campus Clinic is located beside the SWS Office</li>
+          </ol>
+        </section>
+      </main>
+    </div>
+    <script src="js/global-animation.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const btn = document.getElementById("directionsBtn");
+
+        btn.addEventListener("click", () => {
+          window.open(
+            "https://www.google.com/maps/search/?api=1&query=Asian+College+of+Technology+Cebu",
+            "_blank",
+          );
+        });
+      });
+    </script>
+  </body>
+</html>
