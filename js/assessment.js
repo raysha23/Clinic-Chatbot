@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
     data.water === "Yes" ? "Good" : "Poor";
 
   // --- TRIAGE LOGIC ---
-  let state = "moderate"; // default state
+  let state = "urgent"; // default state
 
   if (
     data.severity.includes("Serious") || // if using simple terms
@@ -77,16 +77,16 @@ document.addEventListener("DOMContentLoaded", () => {
 // --- BUTTON EVENTS ---
 document.addEventListener("DOMContentLoaded", () => {
   const backBtn = document.querySelector(".btn-secondary");
-  const scheduleBtn = document.querySelector(".btn-primary");
+  const notifyClinicBtn = document.querySelector("#notify-clinic");
 
   // Back to Home
   backBtn.addEventListener("click", () => {
     window.location.href = "index.html";
   });
 
-  // Schedule Button
-  scheduleBtn.addEventListener("click", () => {
-    alert("Redirecting to clinic scheduling...");
+  // Notify Clinic Button
+  notifyClinicBtn.addEventListener("click", () => {
+    alert("Notifying clinic that you're coming...");
     // You can change this later
     // window.location.href = "schedule.html";
   });
